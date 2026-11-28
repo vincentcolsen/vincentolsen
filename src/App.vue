@@ -6,6 +6,7 @@
     <ProfileInfo :profile="profile" />
     <AboutMe :about="about" />
     <WorkExperience :jobs="jobs" />
+    <ProjectList :projects="projects" />
     <ProfileCertifications :certifications="certifications" />
     <WebpageLinks :links="links" />
   </main>
@@ -15,10 +16,11 @@
 import AboutMe from '@/components/AboutMe.vue'
 import ProfileCertifications from '@/components/ProfileCertifications.vue'
 import ProfileInfo from '@/components/ProfileInfo.vue'
+import ProjectList from '@/components/ProjectList.vue'
 import ThemeToggle from '@/components/ThemeToggle.vue'
 import WebpageLinks from '@/components/WebpageLinks.vue'
 import WorkExperience from '@/components/WorkExperience.vue'
-import { about, certifications, jobs, links, profile } from '@/content/profile.js'
+import { about, certifications, jobs, links, profile, projects } from '@/content/profile.js'
 </script>
 
 <style scoped>

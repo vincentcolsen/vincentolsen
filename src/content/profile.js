@@ -45,6 +45,19 @@ export const jobs = [
   },
 ]
 
+export const projects = [
+  {
+    name: 'Golden Kubestronaut mock exams',
+    href: 'https://exams.vincentolsen.no/',
+    description: 'Mock exams for the ten CNCF multiple-choice certifications. Each one is published after I have passed the real exam myself.',
+  },
+  {
+    name: 'CTF for beginners',
+    href: 'https://github.com/vincent-olsen/ctf-for-beginners',
+    description: 'A beginner-friendly capture the flag: about 50 challenges with write-ups, and one command to run it all on CTFd.',
+  },
+]
+
 // Mirrors the Credly profile linked below; update both together.
 export const certifications = {
   summary: 'Kubestronaut: all five CNCF Kubernetes certifications, plus ten more.',
