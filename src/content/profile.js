@@ -45,14 +45,38 @@ export const jobs = [
   },
 ]
 
+export const projects = [
+  {
+    name: 'Golden Kubestronaut mock exams',
+    href: 'https://exams.vincentolsen.no/',
+    description: 'Mock exams for the ten CNCF multiple-choice certifications. Each one is published after I have passed the real exam myself.',
+  },
+  {
+    name: 'CTF for beginners',
+    href: 'https://github.com/vincent-olsen/ctf-for-beginners',
+    description: 'A beginner-friendly capture the flag: about 50 challenges with write-ups, and one command to run it all on CTFd.',
+  },
+]
+
+// Mirrors the Credly profile linked below; update both together.
 export const certifications = {
-  summary: 'Kubestronaut: all five CNCF Kubernetes certifications.',
+  summary: 'Kubestronaut: all five CNCF Kubernetes certifications, plus ten more.',
   items: [
     { short: 'CKA', name: 'Certified Kubernetes Administrator' },
     { short: 'CKS', name: 'Certified Kubernetes Security Specialist' },
     { short: 'CKAD', name: 'Certified Kubernetes Application Developer' },
     { short: 'KCSA', name: 'Kubernetes and Cloud Native Security Associate' },
     { short: 'KCNA', name: 'Kubernetes and Cloud Native Associate' },
+    { short: 'CAPA', name: 'Certified Argo Project Associate' },
+    { short: 'CBA', name: 'Certified Backstage Associate' },
+    { short: 'CCA', name: 'Cilium Certified Associate' },
+    { short: 'CGOA', name: 'Certified GitOps Associate' },
+    { short: 'CNPA', name: 'Certified Cloud Native Platform Engineering Associate' },
+    { short: 'ICA', name: 'Istio Certified Associate' },
+    { short: 'KCA', name: 'Kyverno Certified Associate' },
+    { short: 'OTCA', name: 'OpenTelemetry Certified Associate' },
+    { short: 'PCA', name: 'Prometheus Certified Associate' },
+    { short: 'Anthropic', name: 'Claude Certified Architect – Foundations' },
   ],
 }
 
