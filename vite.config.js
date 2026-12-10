@@ -3,9 +3,10 @@ import { fileURLToPath, URL } from 'node:url'
 import vue from '@vitejs/plugin-vue'
 import { defineConfig } from 'vite'
 
-// GitHub Pages cannot set response headers, so the production build ships the
-// Content-Security-Policy as a <meta> tag. Bare inline <script> blocks are allowed
-// by hash, computed from the final HTML so editing them never desyncs the policy.
+// The production build ships the Content-Security-Policy as a <meta> tag, because
+// bare inline <script> blocks are allowed by hash and the hashes come from the final
+// HTML, so editing them never desyncs the policy. Directives a <meta> policy cannot
+// carry (frame-ancestors) are sent as a response header from vercel.json.
 // The dev server is left without a policy because Vite injects styles inline there.
 function contentSecurityPolicy() {
   return {
