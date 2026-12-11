@@ -4,7 +4,19 @@
   "installCommand": "npm ci --ignore-scripts",
   "buildCommand": "npm run build",
   "outputDirectory": "dist",
+  "redirects": [
+    {
+      "source": "/:path((?!\\.well-known/mta-sts\\.txt$).*)",
+      "has": [{ "type": "host", "value": "mta-sts.vincentolsen.no" }],
+      "destination": "https://vincentolsen.no/:path",
+      "permanent": true
+    }
+  ],
   "headers": [
+    {
+      "source": "/.well-known/mta-sts.txt",
+      "headers": [{ "key": "Content-Type", "value": "text/plain; charset=utf-8" }]
+    },
     {
       "source": "/(.*)",
       "headers": [

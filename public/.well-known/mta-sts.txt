@@ -1,0 +1,5 @@
+version: STSv1
+mode: testing
+mx: mx1.mailchannels.net
+mx: mx2.mailchannels.net
+max_age: 86400
